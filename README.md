@@ -1,5 +1,7 @@
 # Breeze
 
+> **Archived.** Breeze is no longer maintained. For a self-hosted chat UI over local Ollama models, use [Open WebUI](https://github.com/open-webui/open-webui). The code stays here as a reference.
+
 A full-stack AI chat app with streaming responses, web search, vision, and extended thinking. Built on Next.js 16 + FastAPI, powered by local Ollama models.
 
 ## Stack

@@ -997,3 +997,13 @@ added: `MONGO_URI`, `NEXTAUTH_SECRET`, `BREEZE_API_KEY`, …) crashes at import 
 `extra_forbidden`. If docker-compose passes a shared env file to the backend
 container, it will not boot. Fix is `extra="ignore"` in `SettingsConfigDict`.
 Not changed -- outside what was asked.
+
+---
+
+# Archive Breeze (2026-12-18)
+
+Replaced by Open WebUI v0.14.2 (`~/code/open-webui/docker-compose.yml`, host
+network, `127.0.0.1:8080`, Ollama at `127.0.0.1:11435` per the phoenix drop-in).
+
+- [x] README notice
+- [x] Commit, push, archive `localhostd3veloper/breeze` on GitHub
